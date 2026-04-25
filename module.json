@@ -1,16 +1,16 @@
 {
   "id": "dragonbane-roll-damage",
-  "title": "DragonBane - Roll Damage",
+  "title": "Dragonbane Roll Damage",
   "version": "1.0.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
   },
-  "description": "<p>Adds a button to Skill roll for simply rolling damage.</p>",
   "flags": {
     "canUpload": true
   },
   "action": "manageModule",
+  "description": "",
   "scripts": [
     "scripts/dragonbane-extension.js"
   ]
